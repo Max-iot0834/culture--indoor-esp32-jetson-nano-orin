@@ -17,6 +17,7 @@ Réseau isolé, dashboard Streamlit, bot Telegram et cycle 12/12 autonome.
 - **ESP32 Prises** :  
   - Prise A : déshumidificateur (auto selon humidité ou forcé)  
   - Prise B : lampes en cycle 12/12 autonome (DS3231, minuit → midi)
+  - ![ESP32 Prises](esp32s3-prises.jpeg)
 
 - **Capteurs** : SHTxx (climat haute précision) + capteurs d’humidité de sol par zone
 
@@ -24,6 +25,7 @@ Réseau isolé, dashboard Streamlit, bot Telegram et cycle 12/12 autonome.
 
 Le système est relié à un routeur **TP-Link** dédié.  
 Cela permet de garder la main à distance (dashboard + bot Telegram) même en cas de coupure de la fibre ou du réseau principal de la maison. Le routeur maintient une connexion indépendante pour la supervision et les commandes.
+![TP-Link et Jetson](tp-link-jetson.jpeg)
 
 ## Fonctionnement
 
@@ -39,3 +41,4 @@ Le format est léger et directement exploitable. L’objectif est de constituer 
 ## Avertissement
 
 Le projet manipule du 230 V. Sécurité obligatoire (section de câble, terre non coupée, séparation basse/haute tension).
+![Jetson](jetson1.jpeg)
