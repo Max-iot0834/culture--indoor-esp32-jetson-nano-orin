@@ -10,6 +10,7 @@ Réseau isolé, dashboard Streamlit, bot Telegram et cycle 12/12 autonome.
   - `janus_dashboard.py` : interface web Streamlit (contrôles + graphiques)  
   - `janus_bot.py` : bot Telegram pour le suivi et les commandes à distance  
   - Services système qui relancent automatiquement les processus après un plantage ou une coupure
+  - ![Dashboard](dashboard.jpeg)
 
 - **ESP32 Gateway** : reçoit les ordres de ventilation et les redistribue en ESP-NOW aux ventilateurs et à l’extracteur
 
