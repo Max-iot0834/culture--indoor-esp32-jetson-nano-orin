@@ -19,11 +19,21 @@ Réseau isolé, dashboard Streamlit, bot Telegram et cycle 12/12 autonome.
 
 - **Capteurs** : SHTxx (climat haute précision) + capteurs d’humidité de sol par zone
 
+- ## Accès distant
+
+Le système est relié à un routeur **TP-Link** dédié.  
+Cela permet de garder la main à distance (dashboard + bot Telegram) même en cas de coupure de la fibre ou du réseau principal de la maison. Le routeur maintient une connexion indépendante pour la supervision et les commandes.
+
 ## Fonctionnement
 
 Les ESP32 envoient les mesures → le receiver les écrit dans `data.json` → le dashboard et le bot les affichent.  
 Toute modification (dashboard ou Telegram) est renvoyée aux ESP32.  
 Le cycle des lampes continue même si la Jetson ou le réseau tombe.
+
+## Historique & données
+
+Toutes les mesures (climat, sols, ventilation, états) sont archivées automatiquement toutes les 5 minutes sur un **disque dur externe HDD** au format JSONL structuré (`janus_history.jsonl`).  
+Le format est léger et directement exploitable. L’objectif est de constituer un jeu de données propre pour entraîner plus tard un modèle de machine learning sur la culture, sans consommer d’espace inutile sur la Jetson.
 
 ## Avertissement
 
